@@ -1,0 +1,29 @@
+*{
+  margin:0px;
+}
+#card{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-around;
+}
+#card div{
+  box-shadow:3px 4px 5px gray;
+  padding:20px;
+  background-color: burlywood;
+  
+}
+.Navbar{
+  display:flex;
+  flex-direction :center;
+  justify-content: space-around;
+  padding:20px;
+  background-color: gray;
+}
+
+.Navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 8px 15px;
+}
