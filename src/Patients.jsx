@@ -1,7 +1,9 @@
-import React from 'react'
+import React,{useContext} from 'react'
 import useFetch from './useFetch.jsx'
 import { Link } from 'react-router-dom';
+import { HelloContext } from "./App"
 function Patients(){
+    const details=useContext(HelloContext);
     const {data,load,error}=useFetch("https://doc-back.onrender.com/patients")
     if(load){
         return <h1>patients data is loading.....</h1>
@@ -15,6 +17,12 @@ function Patients(){
         data.length===0 ? <h1>Patients not available</h1> : (
         <>
         <h1>Patients Information</h1>
+        <div>
+            <h1>Hospital Management System</h1>
+    <h2>Hospita Name:{details.name}</h2>
+    <h2>Hospital CEO:{details.CEO}</h2>
+    <h2>Hosiptal CoFounder:{details.CoFounder}</h2>
+        </div>
         <div id="card">
             {
                 data.map((v,i)=>(
