@@ -31,7 +31,7 @@ function Patients(){
                         <h3>patient disease:{v.disease}</h3>
                         <h4>patient gender:{v.gender}</h4>
                         
-
+<Link to={`/patients/${v.id}`}>View Patient Details</Link>
                         </div>
                 ))
             }
